@@ -1,4 +1,4 @@
-# 🎬 Brand Guardian AI
+# Brand Guardian AI
 
 So this one came from a real problem — how do you know if a YouTube ad 
 actually follows FTC guidelines? You'd have to watch it, read the transcript, 
