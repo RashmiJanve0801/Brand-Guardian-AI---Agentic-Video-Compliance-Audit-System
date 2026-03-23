@@ -59,22 +59,3 @@ debug it in production?
 | **Infra** | Docker, python-dotenv |
 
 ---
-
-## Project Structure
-
-brand-guardian-ai/
-├── pipeline/
-│   ├── nodes.py          # each step in the audit pipeline
-│   ├── edges.py          # decision logic between steps
-│   └── workflow.py       # LangGraph graph definition
-├── retriever/
-│   └── compliance_rag.py # fetches FTC/YT rules
-├── extractor/
-│   ├── transcript.py     # Azure Video Indexer
-│   └── ocr.py            # on-screen text
-├── main.py               # FastAPI app
-├── requirements.txt
-└── README.md
-
-
-
